@@ -1,1 +1,10 @@
-# DevOps Field Manual Labs
+# DevOps Labs
+
+I'm learning DevOps from the start, and this is where I keep my hands-on work.
+Each folder is one topic, with what I built, what broke and how I fixed it.
+
+I'm following the "Decoding DevOps" course by Imran Teli. My main cloud is Azure.
+
+## Topics
+
+- [01-linux](01-linux): log analysis, SSH keys, and an nginx incident I caused and fixed
