@@ -1,4 +1,4 @@
-# SSH into myself (Module 1, Lab 1.5)
+# SSH into myself
 
 ## The idea
 SSH is a secure remote command line. The server keeps my public key (the padlock) and I keep the private key. I practiced on my own machine, so it cost nothing.
