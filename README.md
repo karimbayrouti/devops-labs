@@ -7,4 +7,4 @@ I'm following the "Decoding DevOps" course by Imran Teli. My main cloud is Azure
 
 ## Topics
 
-- [01-linux](01-linux): log analysis, SSH keys, and an nginx incident I caused and fixed
+- [00-before-course](00-before-course): log analysis, SSH keys, and an nginx incident I caused and fixed
