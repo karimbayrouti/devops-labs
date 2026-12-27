@@ -1,4 +1,4 @@
-# Log detective (Module 1, Lab 1.3)
+# Log detective
 
 Log file: access.log (20 lines). Word 1 is the IP, word 7 is the path, word 9 is the status code.
 
