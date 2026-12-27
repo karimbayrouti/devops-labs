@@ -1,4 +1,4 @@
-# Incident report: nginx would not restart (Module 1, Lab 1.4)
+# Incident report: nginx would not restart
 
 ## What happened
 I deleted one semicolon from line 22 of /etc/nginx/sites-enabled/default on purpose, then restarted nginx. The restart failed and the website went down.
